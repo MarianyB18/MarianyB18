@@ -8,8 +8,6 @@
 
 <img align="right" width="300" src="./assets/about.jpg" alt="Character with glasses looking at a laptop" />
 
-## hey there 👋
-
 I'm **Mariany**, a developer in the making.
 
 📍 Rio Verde, GO<br>
@@ -17,7 +15,6 @@ I'm **Mariany**, a developer in the making.
 🎂 19 years old<br>
 📚 Off the keyboard, I'm reading
 
-<br clear="right" />
 
 ## 🛠 Languages and tools
 
