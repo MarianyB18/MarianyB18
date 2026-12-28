@@ -16,7 +16,7 @@ I'm **Mariany**, a developer in the making.
 📚 Off the keyboard, I'm reading
 
 
- 🛠 Languages and tools
+ ###🛠 Languages and tools
 
 **Languages and web**<br>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="HTML5" />&nbsp;&nbsp;
